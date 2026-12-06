@@ -14,7 +14,16 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3001](http://localhost:3001) with your browser to see the application.
+
+## Backend API
+
+The frontend reads its backend URL from `NEXT_PUBLIC_API_BASE` in `.env.local`.
+The default value is `http://localhost:3000/api`. Change the host or port there
+if the backend is running elsewhere, then restart the frontend development server.
+
+Use `.env.example` as a template when setting up the project on another machine.
+Do not put backend credentials or secrets in frontend environment files.
 
 ## Learn More
 
